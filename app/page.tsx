@@ -28,7 +28,7 @@ export default function Home() {
 
     <section className="headingMd padding1px">
       <p>
-        私はフルスタックエンジニアです。
+        私はNextjsエンジニアです。
       </p>
     </section>
     <section className="headingMd padding1px">
